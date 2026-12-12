@@ -91,22 +91,7 @@ main:focus { outline: none; }
 @media (min-width: 768px) { .pulsante-grande { width: auto; } }
 .ico-pulsante { width: 26px; height: 26px; flex: none; }
 
-/* Copia numero: solo desktop con mouse */
-.copia-numero {
-  display: none; align-items: center; gap: 8px; min-height: 48px; padding: 8px 18px;
-  font: inherit; font-size: 1rem; font-weight: 600; color: var(--accento);
-  background: transparent; border: 1.5px solid var(--bordo); border-radius: 999px; cursor: pointer;
-}
-.copia-numero svg { width: 18px; height: 18px; }
-.copia-numero:hover { border-color: var(--accento); }
-@media (min-width: 768px) and (hover: hover) { .js .copia-numero:not([hidden]) { display: inline-flex; } }
-.numero-con-copia { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-.avviso-copia {
-  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); margin: 0;
-  padding: 14px 24px; border-radius: 999px; background: var(--inchiostro); color: var(--bianco); font-weight: 700;
-  opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 300;
-}
-.avviso-copia.visibile { opacity: 1; }
+.riga-numero { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 
 /* ---------- Testata ---------- */
 .testata {
@@ -422,7 +407,7 @@ main:focus { outline: none; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 @media print {
-  .testata, .barra-mobile, .mappa, .copia-numero, .skip-link { display: none !important; }
+  .testata, .barra-mobile, .mappa, .skip-link { display: none !important; }
   body { padding: 0; }
   .js .rivela { opacity: 1; transform: none; }
 }

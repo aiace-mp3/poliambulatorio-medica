@@ -26,49 +26,6 @@
     });
   }
 
-  /* ---------- Copia numero (solo desktop) ---------- */
-  var avviso = document.getElementById('avviso-copia');
-  var timerAvviso;
-  function mostraAvviso(testo) {
-    if (!avviso) return;
-    avviso.textContent = testo;
-    avviso.classList.add('visibile');
-    clearTimeout(timerAvviso);
-    timerAvviso = setTimeout(function () { avviso.classList.remove('visibile'); }, 2500);
-  }
-  function copiaVecchioMetodo(testo) {
-    var area = document.createElement('textarea');
-    area.value = testo;
-    area.setAttribute('readonly', '');
-    area.style.position = 'fixed';
-    area.style.opacity = '0';
-    document.body.appendChild(area);
-    area.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
-    document.body.removeChild(area);
-    return ok;
-  }
-  document.querySelectorAll('.copia-numero').forEach(function (bottone) {
-    bottone.hidden = false;
-    var etichetta = bottone.lastChild;
-    bottone.addEventListener('click', function () {
-      var numero = bottone.getAttribute('data-numero');
-      var conferma = function () {
-        mostraAvviso('Numero copiato');
-        etichetta.textContent = 'Numero copiato';
-        setTimeout(function () { etichetta.textContent = 'Copia numero'; }, 2500);
-      };
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(numero).then(conferma, function () {
-          if (copiaVecchioMetodo(numero)) conferma();
-        });
-      } else if (copiaVecchioMetodo(numero)) {
-        conferma();
-      }
-    });
-  });
-
   /* ---------- Carosello: solo a comando, nessuno scorrimento automatico ---------- */
   var binario = document.getElementById('carosello-binario');
   if (binario) {
