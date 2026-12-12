@@ -1,0 +1,13 @@
+# Pagina e istruzioni di attivazione del modulo: restano solo sul computer
+_attivazione/
+
+# Foto originali non ottimizzate (quelle usate dal sito sono in assets/img/)
+immagini sito medica/
+
+# File di sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configurazione locale di Claude Code
+.claude/

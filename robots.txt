@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /grazie.html
+
+Sitemap: https://aiace-mp3.github.io/poliambulatorio-medica/sitemap.xml
