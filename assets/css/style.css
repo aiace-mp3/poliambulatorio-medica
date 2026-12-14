@@ -102,13 +102,13 @@ main:focus { outline: none; }
 @supports (backdrop-filter: blur(8px)) { .testata { background: rgba(255, 255, 255, .85); backdrop-filter: blur(10px); } }
 .testata-riga { display: flex; align-items: center; gap: 12px; min-height: var(--altezza-testata); padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
 .marchio { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--inchiostro); margin-right: auto; min-height: 48px; }
-.marchio-logo { width: 56px; height: auto; }
+.marchio-logo { width: 64px; height: auto; }
 .marchio-nome { font-size: 1rem; line-height: 1.15; font-weight: 500; color: var(--testo-2); }
 .marchio-nome strong { display: block; font-size: 1.2rem; font-weight: 700; color: var(--inchiostro); }
 @media (max-width: 399px) {
   .marchio-nome { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
-@media (min-width: 768px) { .marchio-logo { width: 64px; } }
+@media (min-width: 768px) { .marchio-logo { width: 76px; } :root { --altezza-testata: 88px; } }
 .pulsante-testata { min-height: 52px; padding: 8px 18px; font-size: 1rem; gap: 8px; white-space: nowrap; }
 .pulsante-testata .ico-pulsante { width: 20px; height: 20px; }
 .testata-numero { display: none; }
