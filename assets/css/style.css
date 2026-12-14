@@ -31,7 +31,7 @@
 
   --raggio: 14px;
   --raggio-grande: 20px;
-  --altezza-testata: 84px;
+  --altezza-testata: 104px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Croce del logo (quattro blocchi a L), usata come motivo */
@@ -102,15 +102,21 @@ main:focus { outline: none; }
 @supports (backdrop-filter: blur(8px)) { .testata { background: rgba(255, 255, 255, .85); backdrop-filter: blur(10px); } }
 .testata-riga { display: flex; align-items: center; gap: 12px; min-height: var(--altezza-testata); padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
 .marchio { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--inchiostro); margin-right: auto; min-height: 48px; }
-.marchio-logo { width: 72px; height: auto; }
+.marchio-logo { width: 94px; height: auto; }
 .marchio-nome { font-size: 1rem; line-height: 1.15; font-weight: 500; color: var(--testo-2); }
 .marchio-nome strong { display: block; font-size: 1.2rem; font-weight: 700; color: var(--inchiostro); }
 @media (max-width: 399px) {
   .marchio-nome { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
-@media (min-width: 768px) { .marchio-logo { width: 92px; } :root { --altezza-testata: 102px; } }
+@media (min-width: 768px) { .marchio-logo { width: 120px; } :root { --altezza-testata: 128px; } }
 .pulsante-testata { min-height: 52px; padding: 8px 18px; font-size: 1rem; gap: 8px; white-space: nowrap; }
 .pulsante-testata .ico-pulsante { width: 20px; height: 20px; }
+/* Telefoni: logo grande, pulsante e menu restano sulla stessa riga */
+@media (max-width: 479px) {
+  .testata-riga { gap: 8px; }
+  .pulsante-testata { padding: 8px 14px; }
+}
+@media (max-width: 359px) { .testata-riga { padding-left: 12px; padding-right: 12px; } .marchio-logo { width: 66px; } .pulsante-testata { padding: 8px 10px; } }
 .testata-numero { display: none; }
 @media (min-width: 768px) {
   .testata-numero { display: inline; font-weight: 600; opacity: .9; margin-left: 6px; }
