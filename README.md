@@ -14,7 +14,7 @@ assets/js/main.js     menu, copia numero, mappa al clic, validazione, dissolvenz
 assets/img/           immagini ottimizzate, logo, favicon, immagine Open Graph
 favicon.ico
 robots.txt, sitemap.xml
-(CNAME non presente: va creato solo per un dominio personalizzato)
+CNAME                 dominio del sito: poliambulatorio-medica.it (non cancellare)
 .nojekyll             dice a GitHub Pages di pubblicare i file così come sono
 _attivazione/         NON pubblicata (in .gitignore): attivazione del modulo
 ```
@@ -56,16 +56,14 @@ L'indirizzo email dello studio non compare mai nei file del sito.
 5. Sostituire `[URL_SITO]` con quell'indirizzo (senza barra finale), fare commit e push.
 6. Attivare **Enforce HTTPS** nella stessa pagina delle impostazioni.
 
-### Dominio personalizzato (facoltativo)
+### Dominio
 
-Il file `CNAME` non è presente: GitHub Pages legge il suo contenuto come nome di dominio,
-quindi va creato solo quando serve e non può contenere commenti.
+Il sito usa il dominio `poliambulatorio-medica.it` (con il trattino), registrato su Register.it.
 
-- Per usare un dominio (es. `www.poliambulatoriomedica.it`): creare il file `CNAME` e scrivere **solo** il dominio,
-  su una riga, senza `https://` e senza altro testo. Poi, dal pannello del registrar, creare un record
-  `CNAME` per `www` che punta a `NOMEUTENTE.github.io`, e impostare lo stesso dominio in Settings → Pages.
-
-Ricordarsi di aggiornare `[URL_SITO]` con il dominio definitivo.
+- Il file `CNAME` contiene solo il dominio: non cancellarlo e non aggiungere commenti.
+- DNS su Register: quattro record A (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`)
+  e un record CNAME `www` verso `aiace-mp3.github.io`.
+- L'indirizzo è scritto in `index.html`, `privacy.html`, `robots.txt` e `sitemap.xml`: se cambia, va aggiornato lì.
 
 ## Palette colori (ricavata dal logo)
 
